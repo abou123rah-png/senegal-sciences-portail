@@ -1,0 +1,8 @@
+Résumé : Oscillation électrique libre – Circuit LC (Terminale S2)
+
+Circuit LC = condensateur + bobine.
+Décharge du condensateur dans la bobine → oscillations sinusoïdales.
+
+Équation différentielle : üc + (1/LC) uc = 0
+
+Exercice : analyse du montage, équation différentielle, calcul de L.

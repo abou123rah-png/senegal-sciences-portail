@@ -1,0 +1,10 @@
+Résumé : Réactions Nucléaires – Fiche complète (Terminale S2)
+
+Structure du noyau : protons (Z) + neutrons (A-Z)
+Radioactivité : α (hélium), β– (électron), β+ (positron), γ (photon)
+
+Lois de Soddy :
+- Conservation du nombre de nucléons A
+- Conservation de la charge Z
+
+Masse défaut : ∆m = Z·mp + (A–Z)·mn – mX
