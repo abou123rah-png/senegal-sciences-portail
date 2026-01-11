@@ -12,4 +12,4 @@ Créée par Doro Cissé.
 ## Lancer localement
 ```bash
 npm install
-npm run dev
+npm run dev# senegal-sciences-portail
