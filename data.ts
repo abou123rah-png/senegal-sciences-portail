@@ -18,7 +18,7 @@ export const DOCUMENTS: DocumentContent[] = [
     category: 'Chemistry',
     level: 'Terminale S2/L2',
     description: 'Je retiens sur les acides faibles, bases faibles et le calcul du pH.',
-    content: '',
+    content: ' télécharger ci-dessus',
     pdfFile: 'acides-bases-faibles-fiche-cours.pdf',
     summaryFile: 'acides-bases-faibles-fiche-cours.txt',
     tags: ['Chimie', 'pH', 'Acide-Base']
@@ -55,5 +55,16 @@ export const DOCUMENTS: DocumentContent[] = [
     pdfFile: 'calendrier-compositions-2025-2026.pdf',
     summaryFile: 'calendrier-compositions-2025-2026.txt',
     tags: ['Calendrier', 'Examens', 'Pikine']
+  },
+   {
+    id: '5',
+    title: 'devoir-n2-plastiques-2025-2026',
+    category: 'Chemistry',
+    level: 'Tous Niveaux',
+    description: 'devoir-n2-plastiques-2025-2026.',
+    content: '',
+    pdfFile: 'Devoir n 2 TL2.pdf',
+    summaryFile: 'devoir-n1-plastiques-2025-2026.txt',
+    tags: ['Cdevoir', 'Examens', 'terminale L2' ,  'Pikine']
   },
 ];
